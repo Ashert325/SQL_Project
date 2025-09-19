@@ -100,5 +100,5 @@ Query: [3_retention_analysis.sql](/3_retention_analysis.sql)
 
 ## Technical Details
 - **Database:** PostgreSQL
-- **Analysis Tolls:** PostgreSQL
+- **Analysis Tools:** PostgreSQL, DBeaver, PGadmin
 - **Visualization:** ChatGPT
